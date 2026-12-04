@@ -3,6 +3,8 @@
 
 # Local working drafts and generated scratch files
 /GhostLab Paper (Draft).docx
+/GhostLab_II_AGENT_GOAL.md
+/GhostLab_II_METHODOLOGY.md
 /tmp_paper_rewrite/*
 !/tmp_paper_rewrite/rendered_v8_pdf_contact.png
 
@@ -18,3 +20,20 @@ desktop.ini
 .env
 .env.*
 *.log
+
+# GhostLab II contains private submission materials, research records, model
+# artifacts, working transcripts, and generated archives. Review and explicitly
+# curate a public release before tracking anything from this directory.
+/ghostlab2/
+
+# Local AI assistants and editor session state
+.codex/
+.claude/
+.cursor/
+.aider*
+.continue/
+.vscode/
+.idea/
+__pycache__/
+.pytest_cache/
+.venv/

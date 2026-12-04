@@ -1,92 +1,87 @@
-[![GhostLab paper preview](tmp_paper_rewrite/rendered_v8_pdf_contact.png)](GhostLab_Paper_Revised_IAFOR.pdf)
+# GhostLab and GhostLab II
 
-# GhostLab
+Open research materials for studying televised ghost-encounter narratives and the boundaries of human–AI agency attribution.
 
-Open research materials for **GhostLab: Understanding Sociocultural Patterns and Psychological Factors of Human and Ghost Co-Interactive Existence in Thailand Context through the "Man vs Ghost" (Kon Uat Phee) Program**.
+This repository preserves GhostLab I. GhostLab II is a separate local research project whose working files are not included in this repository. GhostLab I analyzes coded Thai television encounters from “Man vs Ghost” (*Kon Uat Phee*). GhostLab II extends that cultural foundation with a controlled agent-framing experiment, a governance-gated analysis plan for released human–AI conversations, and a cybernetic account of expressed human–ghost–AI interaction.
 
-This repository shares the paper, coded dataset, and analysis outputs so other researchers can study, reproduce, extend, and contribute to the analysis. The project treats televised ghost encounter stories as a media-content corpus. It does not claim to prove supernatural events, population prevalence, or causal psychological mechanisms.
+## Research status
 
-## Full Paper
+The current artifact is `PARTIAL_RESEARCH` and is not ready for owner upload.
 
-- [GhostLab_Paper_Revised_IAFOR.pdf](GhostLab_Paper_Revised_IAFOR.pdf)
+- GhostLab I contains 236 cleaned coded cases across 25 fields.
+- Study II contains 720 planned synthetic cells and 719 valid outputs across 48 complete primary families.
+- The frozen primary AI-frame minus ghost-frame intentionality estimate is −2.9167 percentage points, with bootstrap 95% CI [−5.8333, −0.8333] and sign-flip p = 0.0584.
+- The complete-factorial sensitivity estimate is −2.9787 percentage points with p = 0.0612.
+- Study III processed zero human conversations. The filtered WildChat analysis remains blocked because public access and licensing do not establish project-specific institutional ethics clearance or owner authorization for this secondary analysis.
+- The ACM candidate compiles to 7 pages: 5 main-content pages and 2 reference pages. All pages were rendered at 220 DPI or higher and inspected.
+- Automated validation currently reports 6 passed tests.
 
-## Dataset
+Synthetic model outputs are not human evidence. Expressed stance is not treated as private belief, and observational conversational association is not presented as causal influence. No human records, paid APIs, new participants, model weights, or external submission are included in this repository workflow.
 
-- [Revised-data.xlsx](Revised-data.xlsx) - coded dataset for the Kon Uat Phee / Man vs Ghost corpus.
+## GhostLab I materials
 
-Quick Python load:
+- [Original paper](GhostLab_Paper_Revised_IAFOR.pdf)
+- [Coded dataset](Revised-data.xlsx)
+- [Analysis package](analysis_package/)
+- [Citation record](CITATION.cff)
+- [License](LICENSE.md)
+
+Load the preserved workbook with its documented header row:
 
 ```python
 import pandas as pd
 
 df = pd.read_excel("Revised-data.xlsx", header=3)
-df = df.dropna(axis=1, how="all")
-df = df.dropna(how="all")
-print(df.shape)
-print(df.head())
+df = df.dropna(axis=1, how="all").dropna(how="all")
+print(df.shape)  # (236, 25)
 ```
 
-The spreadsheet contains case-level coded variables such as on-air date, clothing, ghost size, external appearance, location of appearance, time of encounter, encounter realm, haunting locus, expressed emotion, direct action, indirect consequence, motivation, encounter route, resolution method, disturbance level, ghost/observer sex, observer relationship, education, economic status, occupation, region, and province.
+## GhostLab II (local working files)
 
-## Analysis Package
+The paths below describe local working files and are not available in this repository. Results and submission materials remain subject to review.
 
-The [analysis_package](analysis_package) folder contains reusable outputs from the complete statistical analysis:
+The controlling protocol is [GhostLab_II_METHODOLOGY.md](GhostLab_II_METHODOLOGY.md). New work is namespaced under [ghostlab2/](ghostlab2/).
 
-- `analysis_results.json` - machine-readable analysis results.
-- `GhostLab_Complete_Statistical_Analysis.xlsx` - workbook with dashboard, methodology, factor summaries, pairwise tests, significant associations, residuals, cleaned data, and codebook.
-- `GhostLab_Complete_Statistical_Report.html` - self-contained report.
-- `association_*.png`, `factor_*.png`, and `summary_*.png` - generated figures for follow-up study.
+Important locations:
 
-The final paper focuses on one selected discovery rather than reporting every significant association: encounter realm by reported direct action.
+- `ghostlab2/src/` — acquisition, coding, frozen Study I/II analysis, governance-gated Study III logic, synthesis, and figure scripts.
+- `ghostlab2/protocol/` — locked analysis configuration, codebook, and amendments.
+- `ghostlab2/results/` — frozen aggregate results, audits, and claim traceability.
+- `ghostlab2/figures/` — publication figures, source data, descriptions, and provenance manifests.
+- `ghostlab2/literature/` — search strategy, verified reference registry, closest-work matrix, theory, governance audit, and claim-to-reference matrix.
+- `ghostlab2/revisions/revision-2026-12-04-v3/` — versioned manuscript source, bibliography, reports, and rendered previews.
+- `ghostlab2/deliverables/CHI2027_SRC_FINAL/` — separated PCS preparation, owner actions, editable source, and private validation materials.
+- `ghostlab2/deliverables/GhostLabII_CHI2027_FINAL_HANDOFF.zip` — private handoff archive; it contains no raw human records or model weights.
 
-## Reuse and Credit
+Run the permitted local pipeline from the repository root:
 
-These materials are free to use under the license in [LICENSE.md](LICENSE.md), with attribution required.
+```powershell
+python ghostlab2/src/run_all.py
+```
 
-Please credit the main creator:
+The pipeline reuses frozen local synthetic outputs when available and fails closed at the human-data governance gate. It does not transmit human records, recruit participants, submit to PCS, sign documents, or push to upstream.
 
-**Taechasith Kangkhuntod**
+## Final research artifacts
 
-## From the Main Developer
+The current private candidate and owner materials are versioned under `ghostlab2/deliverables/CHI2027_SRC_FINAL/`:
 
-I began this research when I was still in high school, and it has grown with me over four years of study, revision, questioning, and encouragement. GhostLab is not only a dataset or a paper to me; it is a long personal attempt to understand how stories, belief, fear, memory, and culture can be studied with care.
+- [Compiled manuscript candidate](ghostlab2/revisions/revision-2026-12-04-v3/reports/GhostLabII_SRC_REVISED.pdf)
+- [Editable LaTeX source ZIP](ghostlab2/deliverables/CHI2027_SRC_FINAL/05_EDITABLE_SOURCE/GhostLabII_LaTeX_Source.zip)
+- [PCS copy-paste metadata](ghostlab2/deliverables/CHI2027_SRC_FINAL/02_PCS_METADATA/PCS_COPY_PASTE.md)
+- [PCS checklist](ghostlab2/deliverables/CHI2027_SRC_FINAL/02_PCS_METADATA/PCS_CHECKLIST.md)
+- [Submission readiness checklist](ghostlab2/deliverables/CHI2027_SRC_FINAL/04_OWNER_ACTIONS/SUBMISSION_READINESS.md)
+- [Human approvals and student-proof request](ghostlab2/deliverables/CHI2027_SRC_FINAL/04_OWNER_ACTIONS/)
+- [Private QA and evidence ledger](ghostlab2/deliverables/CHI2027_SRC_FINAL/06_PRIVATE_QA/)
+- [Final private handoff ZIP](ghostlab2/deliverables/GhostLabII_CHI2027_FINAL_HANDOFF.zip)
 
-I was privileged to receive generous mentorship and support from Dr. Pat Pataranutaporn from the MIT Media Lab, and from Dr. Pongdet Piromyou and Dr. Pitoon Amornwitthawat from Suranaree University of Technology. I am also deeply grateful to the friends, professors, and supporters who encouraged this work along the way, especially people in the JSTP community.
+These are not evidence of submission. `READY_FOR_OWNER_UPLOAD` remains `NO` until authentic student-status proof, authorship and affiliation confirmation, ethics/data-use authorization, final AI-use disclosure, and owner review are complete. The official CHI 2027 SRC page should be checked again immediately before any upload because its displayed deadline state has been inconsistent.
 
-To future contributors: thank you for taking this work further. Whether you improve the data, question the method, add new analysis, or simply read it with curiosity, I hope this repository becomes a place where unusual questions can be studied seriously, openly, and respectfully.
+## Reuse and credit
+
+GhostLab I materials are available under [LICENSE.md](LICENSE.md), with attribution required. Please credit Taechasith Kangkhuntod as the main creator and preserve the existing GhostLab I attribution.
 
 Suggested citation:
 
-> Kangkhuntod, T., Miankamnerd, K., & Thongchai, C. (2026). *GhostLab: Understanding Sociocultural Patterns and Psychological Factors of Human and Ghost Co-Interactive Existence in Thailand Context through the "Man vs Ghost" (Kon Uat Phee) Program*. GhostLab open research repository.
+> Kangkhuntod, T., Miankamnerd, K., & Thongchai, C. (2026). *GhostLab: Understanding Sociocultural Patterns and Psychological Factors of Human and Ghost Co-Interactive Existence in Thailand Context through the “Man vs Ghost” (Kon Uat Phee) Program*. GhostLab open research repository.
 
-## Contributing
-
-Contributions are welcome. Useful contributions include:
-
-- checking or improving coded cases;
-- adding transparent documentation for new variables;
-- rerunning analyses with reproducible scripts;
-- adding robustness checks or alternative statistical models;
-- improving visualizations or data dictionaries;
-- opening issues for questionable coding, missing provenance, or interpretation risks.
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
-
-## Repository Structure
-
-```text
-.
-|-- GhostLab_Paper_Revised_IAFOR.docx
-|-- GhostLab_Paper_Revised_IAFOR.pdf
-|-- Revised-data.xlsx
-|-- analysis_package/
-|-- tmp_paper_rewrite/rendered_v8_pdf_contact.png
-|-- CITATION.cff
-|-- CONTRIBUTING.md
-|-- LICENSE.md
-`-- README.md
-```
-
-## Research Scope
-
-This is a media-content and narrative-analysis project. The dataset represents coded televised stories, not verified supernatural events and not a random sample of Thai people. Associations should be interpreted as corpus-level narrative patterns.
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. GhostLab I is preserved; GhostLab II changes must remain reproducible, provenance-backed, and explicit about governance limits.
